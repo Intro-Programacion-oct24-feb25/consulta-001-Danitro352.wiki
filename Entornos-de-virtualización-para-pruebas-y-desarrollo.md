@@ -1,7 +1,7 @@
 
 ![image](https://github.com/user-attachments/assets/76b7cec6-847e-4857-ac42-5a2c113e2988)
 
-**Hoy voy a hablar sobre los entornos de virtualización par pruebas y desarrollo mas enfocado en el programa Docker**
+**Hoy voy a hablar sobre los entornos de virtualización para pruebas y desarrollo mas enfocado en el programa Docker**
 
 ## La virtualización 
 Los entornos de virtualización sirven para resolver problemáticas utilizando la instalación de una maquina virtual en el ordenador o equipo del desarrollador la cual tiene el funcionamiento de una plataforma de ejecución evitando correr el código directamente en la maquina host para así evitar posibles errores y no dañar el sistema operativo de el equipo usado.
